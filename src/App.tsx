@@ -8,6 +8,7 @@ import { RuleCards } from './components/RuleCards'
 import { HowItWorks } from './components/HowItWorks'
 import { Security } from './components/Security'
 import { Pricing } from './components/Pricing'
+import { FinalCTA } from './components/FinalCTA'
 import { Footer } from './components/Footer'
 
 export default function App() {
@@ -23,6 +24,7 @@ export default function App() {
         <HowItWorks />
         <Security />
         <Pricing />
+        <FinalCTA />
       </main>
       <Footer />
     </div>
