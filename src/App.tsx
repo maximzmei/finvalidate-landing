@@ -6,6 +6,9 @@ import { Pain } from './components/Pain'
 import { Solution } from './components/Solution'
 import { RuleCards } from './components/RuleCards'
 import { HowItWorks } from './components/HowItWorks'
+import { Security } from './components/Security'
+import { Pricing } from './components/Pricing'
+import { Footer } from './components/Footer'
 
 export default function App() {
   return (
@@ -18,7 +21,10 @@ export default function App() {
         <Solution />
         <RuleCards />
         <HowItWorks />
+        <Security />
+        <Pricing />
       </main>
+      <Footer />
     </div>
   )
 }
