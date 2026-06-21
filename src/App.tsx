@@ -3,6 +3,7 @@ import { Navbar } from './components/Navbar'
 import { Hero } from './components/Hero'
 import { StatsStrip } from './components/StatsStrip'
 import { Pain } from './components/Pain'
+import { Solution } from './components/Solution'
 
 export default function App() {
   return (
@@ -12,6 +13,7 @@ export default function App() {
         <Hero />
         <StatsStrip />
         <Pain />
+        <Solution />
       </main>
     </div>
   )
